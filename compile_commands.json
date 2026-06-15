@@ -1,0 +1,58 @@
+[
+  {
+    "file": "lib/mongoose/mongoose.c",
+    "arguments": [
+      "/data/data/com.termux/files/usr/bin/clang",
+      "-c",
+      "lib/mongoose/mongoose.c",
+      "-o",
+      "obj/lib/mongoose.o"
+    ],
+    "directory": "/data/data/com.termux/files/home/project_mu",
+    "output": "obj/lib/mongoose.o"
+  },
+  {
+    "file": "lib/cjson/cJSON.c",
+    "arguments": [
+      "/data/data/com.termux/files/usr/bin/clang",
+      "-c",
+      "lib/cjson/cJSON.c",
+      "-o",
+      "obj/lib/cjson.o"
+    ],
+    "directory": "/data/data/com.termux/files/home/project_mu",
+    "output": "obj/lib/cjson.o"
+  },
+  {
+    "file": "src/system.c",
+    "arguments": [
+      "/data/data/com.termux/files/usr/bin/clang",
+      "-I.",
+      "-IREFIX/include",
+      "-fsanitize=address",
+      "-fsanitize=undefined",
+      "-c",
+      "src/system.c",
+      "-o",
+      "obj/system.o"
+    ],
+    "directory": "/data/data/com.termux/files/home/project_mu",
+    "output": "obj/system.o"
+  },
+  {
+    "file": "src/auth.c",
+    "arguments": [
+      "/data/data/com.termux/files/usr/bin/clang",
+      "-I.",
+      "-IREFIX/include",
+      "-fsanitize=address",
+      "-fsanitize=undefined",
+      "-c",
+      "src/auth.c",
+      "-o",
+      "obj/auth.o"
+    ],
+    "directory": "/data/data/com.termux/files/home/project_mu",
+    "output": "obj/auth.o"
+  }
+]

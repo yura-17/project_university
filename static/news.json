@@ -1,0 +1,63 @@
+[
+  {
+    "title": "MU x GOSICK",
+    "note": "Cosplay, culture, and campus spirit collide",
+    "url": "/static/news1.jpg?v=3",
+    "author": "Maria Santos",
+    "date": "2026-06-01",
+    "department": "Student Affairs",
+    "tags": ["Events", "Culture", "Cosplay"],
+    "articleContent": [
+      {"type": "paragraph", "content": "Misamis University made history this semester with an unprecedented collaboration with the beloved anime series GOSICK, bringing its iconic characters to life through a grand cosplay event that swept the entire campus off its feet. What began as a small proposal from a group of passionate students quickly snowballed into one of the most talked-about campus events in recent memory, drawing participation from virtually every college and department in the university."},
+      {"type": "header", "content": "A Dream Brought to Life"},
+      {"type": "paragraph", "content": "The event, aptly titled GOSICK at MU: Mysteries Unveiled, was the brainchild of the MU Anime and Pop Culture Society, which spent the better part of four months coordinating with local cosplay groups, faculty advisers, event organizers, and the university administration. Weekly planning meetings, costume workshops, and coordination calls with cosplay communities from Cagayan de Oro and surrounding areas were just some of the behind-the-scenes efforts that went largely unseen by the general student population. The result, however, spoke for itself."},
+      {"type": "header", "content": "Student Participation"},
+      {"type": "paragraph", "content": "Hundreds of students participated, donning elaborate and painstakingly crafted costumes of GOSICK's beloved characters. Victorique de Blois, the enigmatic golden-haired detective with her iconic gothic lolita dress, was perhaps the most popular choice among female participants. Many spent weeks sourcing fabrics from Divisoria and local tailors, determined to capture the perfect silhouette of the mysterious girl who solves crimes from her tower library. Male participants overwhelmingly gravitated toward Kujo Kazuya, the Japanese transfer student whose quiet determination and school uniform made for a recognizable and accessible costume choice. Groups of friends even coordinated their outfits to recreate iconic scenes from the series, turning hallways and open courts into living snapshots of the anime."},
+      {"type": "header", "content": "Campus Transformed"},
+      {"type": "paragraph", "content": "The university grounds were transformed for the occasion. The administration building's steps became the grand staircase of the fictional Saint Marguerite Academy, complete with climbing rose decorations and vintage-style lanterns. The library's upper floor was reimagined as Victorique's tower, filled with stacks of mystery novels and golden-hued decorations that captured the anime's signature aesthetic. Food stalls selling European-inspired treats — crepes, macarons, and earl grey tea — added another layer of immersion, supervised by the Home Economics department and turning the event into a practical learning experience for culinary students."},
+      {"type": "header", "content": "Beyond the Costumes"},
+      {"type": "paragraph", "content": "The event was not merely a costume parade. Organizers prepared a full day of activities including a mystery-solving competition inspired by GOSICK's detective storylines, a fan art exhibit showcasing student illustrations, and a panel discussion on the cultural and historical themes present in the series. The College of Education faculty led an exploration of the anime's treatment of discrimination, war trauma, and human connection — drawing parallels to contemporary social issues that drew a standing-room-only crowd and continued well past its scheduled end time."},
+      {"type": "header", "content": "Looking Ahead"},
+      {"type": "paragraph", "content": "The event concluded with a grand cosplay parade around the campus perimeter, drawing spectators from neighboring barangays and significant local media coverage. Misamis University's administration has expressed overwhelming support for future anime-themed cultural events, citing the tremendous student engagement as proof of their value. Plans are already underway for next semester's collaboration, with student organizations currently pitching their ideas for the next series to be featured."},
+      {"type": "quote", "content": "This event proved that MU students are not just academically driven but also deeply passionate about culture, creativity, and community. We hope to make this an annual tradition. - Dean of Student Affairs"}
+    ]
+  },
+  {
+    "title": "INTRAMURALS",
+    "note": "Sports fest is back",
+    "url": "/static/news2.jpg",
+    "author": "Carlo Reyes",
+    "date": "2026-06-03",
+    "department": "Athletics Office",
+    "tags": ["Sports", "Events"],
+    "articleContent": [
+      {"type": "paragraph", "content": "After a two-year hiatus forced by a combination of health protocols and logistical challenges, the much-anticipated MU Intramurals is finally back and bigger than ever. The announcement alone sent waves of excitement across the student body, with social media posts, group chats, and hallway conversations buzzing with anticipation for weeks before the official opening ceremony. For many students, particularly those in their second and third years who had never experienced an MU Intramurals firsthand, this year's edition carries a special significance that goes beyond mere athletic competition."},
+      {"type": "header", "content": "Sports Categories"},
+      {"type": "paragraph", "content": "Students from all colleges will compete across a wide and diverse range of sports categories including basketball, volleyball, badminton, swimming, track and field, chess, and table tennis. New additions this year are esports and dancesport, two categories that reflect the rapidly evolving interests and talents of the MU student body. The inclusion of esports in particular has generated enormous excitement, with dedicated gaming teams from each college having already begun practicing and strategizing weeks in advance. Dancesport, meanwhile, promises to add a layer of artistic flair and elegance to what is traditionally a purely athletic event."},
+      {"type": "header", "content": "The Spirit of Competition"},
+      {"type": "paragraph", "content": "Beyond the medals and trophies, the MU Intramurals has always been about something far greater than winning. It is a celebration of school spirit, of camaraderie forged through shared sweat and effort, and of the unique bonds that form between students who compete side by side for the honor of their college. Veterans of past Intramurals speak of the experience with unmistakable fondness, recalling late nights of practice, the roar of the crowd during finals, and the bittersweet feeling of crossing the finish line regardless of the outcome."},
+      {"type": "header", "content": "How to Register"},
+      {"type": "paragraph", "content": "Registration is now open at the Office of Student Affairs located at the main administration building. Each college is strongly encouraged to field complete teams across all categories to maximize their points standing and ensure full campus representation. Team rosters must be submitted no later than the deadline indicated on the official Intramurals bulletin board and the university's official social media pages. Students with questions regarding eligibility, category rules, or team composition are advised to approach their respective college coordinators or visit the Athletics Office directly during business hours."},
+      {"type": "quote", "content": "Intramurals is not just about winning — it is about building bonds, developing character, and creating memories that last a lifetime. Welcome back, Mustangs. - Athletics Director"}
+    ]
+  },
+  {
+    "title": "ENROLLMENT NOW",
+    "note": "Second semester, now open",
+    "url": "/static/news3.jpg",
+    "author": "Ana Villanueva",
+    "date": "2026-06-04",
+    "department": "Office of the Registrar",
+    "tags": ["Academic", "Enrollment"],
+    "articleContent": [
+      {"type": "paragraph", "content": "The enrollment period for the second semester of Academic Year 2026-2027 is now officially open, and the university reminds all students to carefully follow the prescribed enrollment procedures to ensure a smooth and hassle-free process. The Registrar's Office has deployed additional staff and extended service hours to accommodate the expected volume of enrollees across all colleges and departments."},
+      {"type": "header", "content": "Before You Enroll"},
+      {"type": "paragraph", "content": "Students are advised to settle all outstanding balances with the cashier before proceeding with enrollment, as accounts with unpaid fees will be flagged and held from the enrollment system. Those with incomplete grades from the previous semester must first secure a removal permit from the registrar's office and complete the necessary requirements before their enrollment can be processed. Scholarship recipients are required to submit updated and complete documentation to the scholarship office prior to enrollment to ensure their grants are properly applied."},
+      {"type": "header", "content": "Online and Walk-in Enrollment"},
+      {"type": "paragraph", "content": "Online enrollment is available through the official MU student portal from 8:00 AM to 5:00 PM on weekdays. Students are strongly encouraged to use the online system to minimize physical queues on campus. Those experiencing technical difficulties with the portal may visit the registrar's office in person during the same hours, where dedicated technical assistance staff will be available. Walk-in enrollment will also be fully accommodated for students without reliable internet access, with designated lanes set up to ensure efficient processing."},
+      {"type": "header", "content": "Requirements for New Students"},
+      {"type": "paragraph", "content": "New students and transferees must present their original documents including their Form 138 or its equivalent, a PSA-issued birth certificate, and a certificate of good moral character from their previous institution. Transferees from other universities must additionally present a transfer credential or honorable dismissal. All original documents will be verified on-site and returned after processing, so students are advised to bring complete photocopies as well to avoid unnecessary delays."},
+      {"type": "quote", "content": "We encourage all students to enroll early and come prepared with complete documents. Our offices are ready to assist you every step of the way. - University Registrar"}
+    ]
+  }
+]

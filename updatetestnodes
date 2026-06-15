@@ -1,0 +1,3 @@
+
+cp src queries wrapper lib -r testnodes/ 
+

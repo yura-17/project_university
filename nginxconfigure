@@ -1,0 +1,4 @@
+
+cp conf/nginx.conf -f ../../usr/etc/nginx/
+nginx -s reload
+

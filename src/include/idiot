@@ -1,0 +1,53 @@
+/* REQUEST TYPE/RESPONSE TYPE, PARAMS */
+/* system.c */
+/* ALL REQUIRES CALLER SESSION TOKEN */
+/*
+enum {
+	SYSTEM_SHUTDOWN,   // key
+	SYSTEM_FETCH_INFO,
+	SYSTEM_SET_FLAGS,
+	SYSTEM_COMMAND,    // command
+	SYSTEM_BROADCAST,  // message
+	SYSTEM_FETCH_PENDING,
+	SYSTEM_FETCH_SESSIONS,
+	SYSTEM_TERMINATE_SESSION, //sessiontoken
+	SYSTEM_TERMIMATE_SYSTEM_SESSIONS,
+	SYSTEM_PENDING_RESPOND, //tempid
+	SYSTEM_FETCH_ENROLL,
+	SYSTEM_ENROLL_RESPOND, //accountId
+	SYSTEM_CHANGE_ACCOUNT_INFO, //accountId
+	SYSTEM_SET_ROLE, //accountId, role
+	SYSTEM_ASSIGN_STRAND, //accountId, strand
+	SYSTEM_ASSIGN_COURSE, //accountId, course
+	SYSTEM_APPLY_SANCTION, //accountId, sanction type, duration
+} systemRequestType; 
+
+/* auth.c */
+enum {
+	AUTH_LOGIN, //accountId, password
+	AUTH_REGISTER, //name, birthday, contactmethod, phonenumber and emailAddress
+	AUTH_FORGOT // accountId, contactMethod, phoneNumber, emailAddress
+} authRequestType;
+
+/* account.c */
+enum {
+	ACCOUNT_FETCH_INFO, //accountId
+	ACCOUNT_EDIT_INFO, //accountId, name, birthday, contactMethod, phoneNumber, emailAddress
+	ACCOUNT_ENROLL //accountId, 
+} accountRequestType;
+
+/* grade.c */
+enum {
+	GRADE_FETCH_INFO, //accountId
+	GRADE_SET_SUBJECT, //accountId, subject bit
+	GRADE_FETCH_SUBJECT, //accountId, subject bit
+} gradeRequestType;
+
+/* finance.c */
+enum {
+	FINANCE_FETCH_INFO, //accountId
+	FINANCE_DEPOSIT, //accountId, amount
+	FINANCE_REMIT //accountId, productId
+} financeRequestType;
+
+*/
